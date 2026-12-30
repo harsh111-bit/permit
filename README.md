@@ -4,7 +4,7 @@
 
 **Roles and grantable permissions for a Next.js app, enforced on the server, with an audit log.**
 
-**[Live demo →](https://permit-demo.vercel.app)**: sign in as an Admin, Editor or Viewer with one click. No sign-up.
+**[Live demo →](https://permit-demo-pi.vercel.app)**: sign in as an Admin, Editor or Viewer with one click. No sign-up.
 
 ## What to try
 
